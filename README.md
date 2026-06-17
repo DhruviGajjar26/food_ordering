@@ -96,17 +96,6 @@ food_ordering/
 
 7. **Start your server** and visit the project URL in a browser.
 
-## Default Admin Login
-
-| Field    | Value |
-|----------|-------|
-| Username | `admin` |
-| Password | `admin` |
-
-Access the admin panel at `/admin/login.php`.
-
-> **Security note:** The default admin password is stored in plain text in the seed data. Change it immediately before deploying to a public or production environment, and consider hashing passwords (e.g. with `password_hash()`) rather than storing them in plain text.
-
 ## Database
 
 The schema (`database/online_food.sql`) includes the following tables: `admin`, `banner`, `category`, `contact_us`, `coupon_code`, `delivery_boy`, `dish`, `dish_cart`, `dish_details`, `order_detail`, `order_master`, `order_status`, `rating`, `setting`, and `user`, and `wallet`.
